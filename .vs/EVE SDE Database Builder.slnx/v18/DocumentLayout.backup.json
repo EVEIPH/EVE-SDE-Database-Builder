@@ -3,20 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\brian\\OneDrive\\EVE Stuff\\EVE IPH Projects\\EVE-SDE-Database-Builder\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{F4BC0852-EF39-362D-3B32-8A4CE9A638C5}|EVE SDE Database Builder\\EVE SDE Database Builder.vbproj|c:\\users\\brian\\onedrive\\eve stuff\\eve iph projects\\eve-sde-database-builder\\eve sde database builder\\frmmain.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{F4BC0852-EF39-362D-3B32-8A4CE9A638C5}|EVE SDE Database Builder\\EVE SDE Database Builder.vbproj|solutionrelative:eve sde database builder\\frmmain.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{F4BC0852-EF39-362D-3B32-8A4CE9A638C5}|EVE SDE Database Builder\\EVE SDE Database Builder.vbproj|c:\\users\\brian\\onedrive\\eve stuff\\eve iph projects\\eve-sde-database-builder\\eve sde database builder\\database classes\\sqlitedb.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{F4BC0852-EF39-362D-3B32-8A4CE9A638C5}|EVE SDE Database Builder\\EVE SDE Database Builder.vbproj|solutionrelative:eve sde database builder\\database classes\\sqlitedb.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F4BC0852-EF39-362D-3B32-8A4CE9A638C5}|EVE SDE Database Builder\\EVE SDE Database Builder.vbproj|c:\\users\\brian\\onedrive\\eve stuff\\eve iph projects\\eve-sde-database-builder\\eve sde database builder\\globals.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{F4BC0852-EF39-362D-3B32-8A4CE9A638C5}|EVE SDE Database Builder\\EVE SDE Database Builder.vbproj|solutionrelative:eve sde database builder\\globals.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+      "AbsoluteMoniker": "D:0:0:{F4BC0852-EF39-362D-3B32-8A4CE9A638C5}|EVE SDE Database Builder\\EVE SDE Database Builder.vbproj|c:\\users\\brian\\onedrive\\eve stuff\\eve iph projects\\eve-sde-database-builder\\eve sde database builder\\sde import classses\\blueprints.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{F4BC0852-EF39-362D-3B32-8A4CE9A638C5}|EVE SDE Database Builder\\EVE SDE Database Builder.vbproj|solutionrelative:eve sde database builder\\sde import classses\\blueprints.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F4BC0852-EF39-362D-3B32-8A4CE9A638C5}|EVE SDE Database Builder\\EVE SDE Database Builder.vbproj|c:\\users\\brian\\onedrive\\eve stuff\\eve iph projects\\eve-sde-database-builder\\eve sde database builder\\frmmain.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{F4BC0852-EF39-362D-3B32-8A4CE9A638C5}|EVE SDE Database Builder\\EVE SDE Database Builder.vbproj|solutionrelative:eve sde database builder\\frmmain.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+      "AbsoluteMoniker": "D:0:0:{F4BC0852-EF39-362D-3B32-8A4CE9A638C5}|EVE SDE Database Builder\\EVE SDE Database Builder.vbproj|c:\\users\\brian\\onedrive\\eve stuff\\eve iph projects\\eve-sde-database-builder\\eve sde database builder\\sdefilesbase.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{F4BC0852-EF39-362D-3B32-8A4CE9A638C5}|EVE SDE Database Builder\\EVE SDE Database Builder.vbproj|solutionrelative:eve sde database builder\\sdefilesbase.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F4BC0852-EF39-362D-3B32-8A4CE9A638C5}|EVE SDE Database Builder\\EVE SDE Database Builder.vbproj|c:\\users\\brian\\onedrive\\eve stuff\\eve iph projects\\eve-sde-database-builder\\eve sde database builder\\frmmain.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{F4BC0852-EF39-362D-3B32-8A4CE9A638C5}|EVE SDE Database Builder\\EVE SDE Database Builder.vbproj|solutionrelative:eve sde database builder\\frmmain.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+      "AbsoluteMoniker": "D:0:0:{F4BC0852-EF39-362D-3B32-8A4CE9A638C5}|EVE SDE Database Builder\\EVE SDE Database Builder.vbproj|c:\\users\\brian\\onedrive\\eve stuff\\eve iph projects\\eve-sde-database-builder\\eve sde database builder\\sde import classses\\mapsecondarysuns.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{F4BC0852-EF39-362D-3B32-8A4CE9A638C5}|EVE SDE Database Builder\\EVE SDE Database Builder.vbproj|solutionrelative:eve sde database builder\\sde import classses\\mapsecondarysuns.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,20 +30,22 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Globals.vb",
-              "DocumentMoniker": "C:\\Users\\brian\\OneDrive\\EVE Stuff\\EVE IPH Projects\\EVE-SDE-Database-Builder\\EVE SDE Database Builder\\Globals.vb",
-              "RelativeDocumentMoniker": "EVE SDE Database Builder\\Globals.vb",
-              "ToolTip": "C:\\Users\\brian\\OneDrive\\EVE Stuff\\EVE IPH Projects\\EVE-SDE-Database-Builder\\EVE SDE Database Builder\\Globals.vb",
-              "RelativeToolTip": "EVE SDE Database Builder\\Globals.vb",
-              "ViewState": "AgIAAMQAAAAAAAAAAAApwNQAAAAQAAAAAAAAAA==",
+              "Title": "SQLiteDB.vb",
+              "DocumentMoniker": "C:\\Users\\brian\\OneDrive\\EVE Stuff\\EVE IPH Projects\\EVE-SDE-Database-Builder\\EVE SDE Database Builder\\Database Classes\\SQLiteDB.vb",
+              "RelativeDocumentMoniker": "EVE SDE Database Builder\\Database Classes\\SQLiteDB.vb",
+              "ToolTip": "C:\\Users\\brian\\OneDrive\\EVE Stuff\\EVE IPH Projects\\EVE-SDE-Database-Builder\\EVE SDE Database Builder\\Database Classes\\SQLiteDB.vb",
+              "RelativeToolTip": "EVE SDE Database Builder\\Database Classes\\SQLiteDB.vb",
+              "ViewState": "AgIAADcAAAAAAAAAAAAzwFAAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-04-01T21:34:35.918Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-25T01:45:44.456Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Bookmark",
@@ -51,40 +57,59 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "SQLiteDB.vb",
-              "DocumentMoniker": "C:\\Users\\brian\\OneDrive\\EVE Stuff\\EVE IPH Projects\\EVE-SDE-Database-Builder\\EVE SDE Database Builder\\Database Classes\\SQLiteDB.vb",
-              "RelativeDocumentMoniker": "EVE SDE Database Builder\\Database Classes\\SQLiteDB.vb",
-              "ToolTip": "C:\\Users\\brian\\OneDrive\\EVE Stuff\\EVE IPH Projects\\EVE-SDE-Database-Builder\\EVE SDE Database Builder\\Database Classes\\SQLiteDB.vb",
-              "RelativeToolTip": "EVE SDE Database Builder\\Database Classes\\SQLiteDB.vb",
-              "ViewState": "AgIAAAgAAAAAAAAAAIA5wB8AAAASAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "SDEFilesBase.vb",
+              "DocumentMoniker": "C:\\Users\\brian\\OneDrive\\EVE Stuff\\EVE IPH Projects\\EVE-SDE-Database-Builder\\EVE SDE Database Builder\\SDEFilesBase.vb",
+              "RelativeDocumentMoniker": "EVE SDE Database Builder\\SDEFilesBase.vb",
+              "ToolTip": "C:\\Users\\brian\\OneDrive\\EVE Stuff\\EVE IPH Projects\\EVE-SDE-Database-Builder\\EVE SDE Database Builder\\SDEFilesBase.vb",
+              "RelativeToolTip": "EVE SDE Database Builder\\SDEFilesBase.vb",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAQwE8AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-04-01T03:20:08.162Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-26T21:04:26.946Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "frmMain.vb [Design]",
-              "DocumentMoniker": "C:\\Users\\brian\\OneDrive\\EVE Stuff\\EVE IPH Projects\\EVE-SDE-Database-Builder\\EVE SDE Database Builder\\frmMain.vb",
-              "RelativeDocumentMoniker": "EVE SDE Database Builder\\frmMain.vb",
-              "ToolTip": "C:\\Users\\brian\\OneDrive\\EVE Stuff\\EVE IPH Projects\\EVE-SDE-Database-Builder\\EVE SDE Database Builder\\frmMain.vb [Design]",
-              "RelativeToolTip": "EVE SDE Database Builder\\frmMain.vb [Design]",
+              "Title": "blueprints.vb",
+              "DocumentMoniker": "C:\\Users\\brian\\OneDrive\\EVE Stuff\\EVE IPH Projects\\EVE-SDE-Database-Builder\\EVE SDE Database Builder\\SDE Import Classses\\blueprints.vb",
+              "RelativeDocumentMoniker": "EVE SDE Database Builder\\SDE Import Classses\\blueprints.vb",
+              "ToolTip": "C:\\Users\\brian\\OneDrive\\EVE Stuff\\EVE IPH Projects\\EVE-SDE-Database-Builder\\EVE SDE Database Builder\\SDE Import Classses\\blueprints.vb",
+              "RelativeToolTip": "EVE SDE Database Builder\\SDE Import Classses\\blueprints.vb",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAnwNgAAABEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-03-11T23:40:13.52Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-12-26T21:00:46.317Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
+              "Title": "mapSecondarySuns.vb",
+              "DocumentMoniker": "C:\\Users\\brian\\OneDrive\\EVE Stuff\\EVE IPH Projects\\EVE-SDE-Database-Builder\\EVE SDE Database Builder\\SDE Import Classses\\mapSecondarySuns.vb",
+              "RelativeDocumentMoniker": "EVE SDE Database Builder\\SDE Import Classses\\mapSecondarySuns.vb",
+              "ToolTip": "C:\\Users\\brian\\OneDrive\\EVE Stuff\\EVE IPH Projects\\EVE-SDE-Database-Builder\\EVE SDE Database Builder\\SDE Import Classses\\mapSecondarySuns.vb",
+              "RelativeToolTip": "EVE SDE Database Builder\\SDE Import Classses\\mapSecondarySuns.vb",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAAAGMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-12-21T01:06:28.461Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "frmMain.vb",
               "DocumentMoniker": "C:\\Users\\brian\\OneDrive\\EVE Stuff\\EVE IPH Projects\\EVE-SDE-Database-Builder\\EVE SDE Database Builder\\frmMain.vb",
               "RelativeDocumentMoniker": "EVE SDE Database Builder\\frmMain.vb",
               "ToolTip": "C:\\Users\\brian\\OneDrive\\EVE Stuff\\EVE IPH Projects\\EVE-SDE-Database-Builder\\EVE SDE Database Builder\\frmMain.vb",
               "RelativeToolTip": "EVE SDE Database Builder\\frmMain.vb",
-              "ViewState": "AgIAAFIEAAAAAAAAAAAIwB8EAAAyAAAAAAAAAA==",
+              "ViewState": "AgIAAFYEAAAAAAAAAAAYwGwEAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-03-11T22:41:33.064Z"
+              "WhenOpened": "2026-07-24T00:51:07.015Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         }

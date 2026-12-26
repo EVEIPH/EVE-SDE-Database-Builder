@@ -1122,6 +1122,7 @@ FinalizeProcessing:
         ' CVS won't get updated names for celestials but the field will be there blank
         ' For MySQL imports, this will work fine since it's done on the MySQL DB, but for
         ' straight CSV it won't do anything.
+        ' TODO need to send it a set of tables to update, then we need the core name tables for them to update, then drop the core tables if they dont' want to import them
         If DBType <> DatabaseType.CSV Then
             Call UpdateDatabase.SetCelestialNames()
         End If
@@ -2224,7 +2225,7 @@ CancelImportProcessing:
 
             ' Now download the zip and extract into that folder
             lblStatus.Text = "Downloading SDE..."
-            Call DownloadFileFromServer("https://developers.eveonline.com/static-data/tranquility/eve-online-static-data-3241024-jsonl.zip", NewDownloadDirectory & "\SDE.zip", Nothing, pgBar)
+            Call DownloadFileFromServer("https://developers.eveonline.com/static-data/tranquility/eve-online-static-data-" & NewBuildData.BuildNumber & "-jsonl.zip", NewDownloadDirectory & "\SDE.zip", Nothing, pgBar)
 
             If CancelDownload Then
                 ' Delete new BuildData and restore old one

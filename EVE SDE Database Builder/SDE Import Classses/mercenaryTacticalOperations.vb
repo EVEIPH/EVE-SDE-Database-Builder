@@ -37,6 +37,7 @@
             New DBTableField("tacticalOperationID", FieldType.int_type, 0, False, True),
             New DBTableField("name", FieldType.nvarchar_type, 100, False),
             New DBTableField("description", FieldType.nvarchar_type, 1000, False),
+            New DBTableField("dungeonID", FieldType.int_type, 0, False),
             New DBTableField("anarchy_impact", FieldType.int_type, 0, False),
             New DBTableField("development_impact", FieldType.int_type, 0, False),
             New DBTableField("infomorph_bonus", FieldType.int_type, 0, False)
@@ -64,9 +65,10 @@
                 DataFields.Add(UpdateDB.BuildDatabaseField("tacticalOperationID", DataField.Key, FieldType.int_type))
                 DataFields.Add(UpdateDB.BuildDatabaseField("name", GetTranslation(.name, Params.ImportLanguageCode), FieldType.nvarchar_type))
                 DataFields.Add(UpdateDB.BuildDatabaseField("description", GetTranslation(.description, Params.ImportLanguageCode), FieldType.nvarchar_type))
-                DataFields.Add(UpdateDB.BuildDatabaseField("anarchy_impact", .anarchy_impact, FieldType.int_type))
-                DataFields.Add(UpdateDB.BuildDatabaseField("development_impact", .development_impact, FieldType.int_type))
-                DataFields.Add(UpdateDB.BuildDatabaseField("infomorph_bonus", .infomorph_bonus, FieldType.int_type))
+                DataFields.Add(UpdateDB.BuildDatabaseField("dungeonID", .dungeonID, FieldType.int_type))
+                DataFields.Add(UpdateDB.BuildDatabaseField("anarchy_impact", .anarchyImpact, FieldType.int_type))
+                DataFields.Add(UpdateDB.BuildDatabaseField("development_impact", .developmentImpact, FieldType.int_type))
+                DataFields.Add(UpdateDB.BuildDatabaseField("infomorph_bonus", .infomorphBonus, FieldType.int_type))
             End With
 
             Call UpdateDB.InsertRecord(TableName, UpdateDB.BuildOrderedRecord(TableName, DataFields))
@@ -84,10 +86,11 @@ End Class
 
 Public Class tacticalOperation
     Public Property _key As Long
-    Public Property anarchy_impact As Integer
+    Public Property anarchyImpact As Integer
     Public Property description As TranslatedNameField
-    Public Property development_impact As Integer
-    Public Property infomorph_bonus As Integer
+    Public Property developmentImpact As Integer
+    Public Property infomorphBonus As Integer
     Public Property name As TranslatedNameField
+    Public Property dungeonID As Integer
 End Class
 

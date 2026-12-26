@@ -162,7 +162,9 @@ Public Class types
             New DBTableField("radius", FieldType.double_type, 0, True),
             New DBTableField("soundID", FieldType.int_type, 0, True),
             New DBTableField("variationparentTypeID", FieldType.int_type, 0, True),
-            New DBTableField("volume", FieldType.double_type, 0, True)
+            New DBTableField("volume", FieldType.double_type, 0, True),
+            New DBTableField("techLevel", FieldType.int_type, 0, True),
+            New DBTableField("shipTreeGroupID", FieldType.int_type, 0, True)
         }
 
         Call UpdateDB.CreateTable(TableName, Table)
@@ -223,6 +225,8 @@ Public Class types
                 DataFields.Add(UpdateDB.BuildDatabaseField("soundID", .soundID, FieldType.int_type))
                 DataFields.Add(UpdateDB.BuildDatabaseField("variationparentTypeID", .variationParentTypeID, FieldType.int_type))
                 DataFields.Add(UpdateDB.BuildDatabaseField("volume", .volume, FieldType.double_type))
+                DataFields.Add(UpdateDB.BuildDatabaseField("techLevel", .techLevel, FieldType.int_type))
+                DataFields.Add(UpdateDB.BuildDatabaseField("shipTreeGroupID", .shipTreeGroupID, FieldType.int_type))
             End With
 
             Call UpdateDB.InsertRecord(TableName, UpdateDB.BuildOrderedRecord(TableName, DataFields))
@@ -287,6 +291,8 @@ Public Class typeID
     Public Property soundID As Integer?
     Public Property variationParentTypeID As Integer?
     Public Property volume As Double?
+    Public Property techLevel As Integer?
+    Public Property shipTreeGroupID As Integer?
 End Class
 
 

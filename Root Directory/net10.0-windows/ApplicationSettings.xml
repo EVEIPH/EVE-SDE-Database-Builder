@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ApplicationSettings.xml>
-  <SDEDirectory>C:\Users\brian\OneDrive\EVE Stuff\EVE IPH Projects\SDE Working\March_31_2026</SDEDirectory>
-  <DatabaseName>March_31_2026</DatabaseName>
+  <SDEDirectory>C:\Users\brian\OneDrive\EVE Stuff\EVE IPH Projects\SDE Working\December_17_2026</SDEDirectory>
+  <DatabaseName>December_17_2026</DatabaseName>
   <FinalDBPath>C:\Users\brian\OneDrive\EVE Stuff\EVE IPH Projects\SDE Working</FinalDBPath>
   <SQLConnectionString>(localdb)\MSSQLLocalDB</SQLConnectionString>
   <SQLPassword />

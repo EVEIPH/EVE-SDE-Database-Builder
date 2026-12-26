@@ -83,45 +83,45 @@ Public Class blueprints
 
                 ' Now upload activities
                 If Not IsNothing(.activities.copying) Then
-                    Call InsertBlueprintActivity(.blueprintTypeID, ActivityCopying, .activities.copying.time)
-                    Call InsertBlueprintMaterials(.blueprintTypeID, .activities.copying.materials, ActivityCopying)
-                    Call InsertBlueprintSkills(.blueprintTypeID, .activities.copying.skills, ActivityCopying)
-                    Call InsertBlueprintProducts(.blueprintTypeID, .activities.copying.products, ActivityCopying)
+                    Call InsertBlueprintActivity(._key, ActivityCopying, .activities.copying.time)
+                    Call InsertBlueprintMaterials(._key, .activities.copying.materials, ActivityCopying)
+                    Call InsertBlueprintSkills(._key, .activities.copying.skills, ActivityCopying)
+                    Call InsertBlueprintProducts(._key, .activities.copying.products, ActivityCopying)
                 End If
 
                 If Not IsNothing(.activities.invention) Then
-                    Call InsertBlueprintActivity(.blueprintTypeID, ActivityInvention, .activities.invention.time)
-                    Call InsertBlueprintMaterials(.blueprintTypeID, .activities.invention.materials, ActivityInvention)
-                    Call InsertBlueprintSkills(.blueprintTypeID, .activities.invention.skills, ActivityInvention)
-                    Call InsertBlueprintProducts(.blueprintTypeID, .activities.invention.products, ActivityInvention)
+                    Call InsertBlueprintActivity(._key, ActivityInvention, .activities.invention.time)
+                    Call InsertBlueprintMaterials(._key, .activities.invention.materials, ActivityInvention)
+                    Call InsertBlueprintSkills(._key, .activities.invention.skills, ActivityInvention)
+                    Call InsertBlueprintProducts(._key, .activities.invention.products, ActivityInvention)
                 End If
 
                 If Not IsNothing(.activities.manufacturing) Then
-                    Call InsertBlueprintActivity(.blueprintTypeID, ActivityManufacturing, .activities.manufacturing.time)
-                    Call InsertBlueprintMaterials(.blueprintTypeID, .activities.manufacturing.materials, ActivityManufacturing)
-                    Call InsertBlueprintSkills(.blueprintTypeID, .activities.manufacturing.skills, ActivityManufacturing)
-                    Call InsertBlueprintProducts(.blueprintTypeID, .activities.manufacturing.products, ActivityManufacturing)
+                    Call InsertBlueprintActivity(._key, ActivityManufacturing, .activities.manufacturing.time)
+                    Call InsertBlueprintMaterials(._key, .activities.manufacturing.materials, ActivityManufacturing)
+                    Call InsertBlueprintSkills(._key, .activities.manufacturing.skills, ActivityManufacturing)
+                    Call InsertBlueprintProducts(._key, .activities.manufacturing.products, ActivityManufacturing)
                 End If
 
                 If Not IsNothing(.activities.research_material) Then
-                    Call InsertBlueprintActivity(.blueprintTypeID, ActivityResearchMaterial, .activities.research_material.time)
-                    Call InsertBlueprintMaterials(.blueprintTypeID, .activities.research_material.materials, ActivityResearchMaterial)
-                    Call InsertBlueprintSkills(.blueprintTypeID, .activities.research_material.skills, ActivityResearchMaterial)
-                    Call InsertBlueprintProducts(.blueprintTypeID, .activities.research_material.products, ActivityResearchMaterial)
+                    Call InsertBlueprintActivity(._key, ActivityResearchMaterial, .activities.research_material.time)
+                    Call InsertBlueprintMaterials(._key, .activities.research_material.materials, ActivityResearchMaterial)
+                    Call InsertBlueprintSkills(._key, .activities.research_material.skills, ActivityResearchMaterial)
+                    Call InsertBlueprintProducts(._key, .activities.research_material.products, ActivityResearchMaterial)
                 End If
 
                 If Not IsNothing(.activities.research_time) Then
-                    Call InsertBlueprintActivity(.blueprintTypeID, ActivityResearchTime, .activities.research_time.time)
-                    Call InsertBlueprintMaterials(.blueprintTypeID, .activities.research_time.materials, ActivityResearchTime)
-                    Call InsertBlueprintSkills(.blueprintTypeID, .activities.research_time.skills, ActivityResearchTime)
-                    Call InsertBlueprintProducts(.blueprintTypeID, .activities.research_time.products, ActivityResearchTime)
+                    Call InsertBlueprintActivity(._key, ActivityResearchTime, .activities.research_time.time)
+                    Call InsertBlueprintMaterials(._key, .activities.research_time.materials, ActivityResearchTime)
+                    Call InsertBlueprintSkills(._key, .activities.research_time.skills, ActivityResearchTime)
+                    Call InsertBlueprintProducts(._key, .activities.research_time.products, ActivityResearchTime)
                 End If
 
                 If Not IsNothing(.activities.reaction) Then
-                    Call InsertBlueprintActivity(.blueprintTypeID, ActivityReaction, .activities.reaction.time)
-                    Call InsertBlueprintMaterials(.blueprintTypeID, .activities.reaction.materials, ActivityReaction)
-                    Call InsertBlueprintSkills(.blueprintTypeID, .activities.reaction.skills, ActivityReaction)
-                    Call InsertBlueprintProducts(.blueprintTypeID, .activities.reaction.products, ActivityReaction)
+                    Call InsertBlueprintActivity(._key, ActivityReaction, .activities.reaction.time)
+                    Call InsertBlueprintMaterials(._key, .activities.reaction.materials, ActivityReaction)
+                    Call InsertBlueprintSkills(._key, .activities.reaction.skills, ActivityReaction)
+                    Call InsertBlueprintProducts(._key, .activities.reaction.products, ActivityReaction)
                 End If
             End With
 
@@ -313,7 +313,6 @@ End Class
 Public Class blueprint
     Public Property _key As Long
     Public Property activities As BlueprintActivities
-    Public Property blueprintTypeID As Integer
     Public Property maxProductionLimit As Integer
 
     Public Class BlueprintActivities

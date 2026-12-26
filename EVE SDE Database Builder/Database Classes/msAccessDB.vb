@@ -297,4 +297,108 @@ Public Class msAccessDB
 
     End Sub
 
+    Public Sub SetCelestialNames()
+        Dim SQL As String
+
+        ' Stars and stargates are set to the solarSystemName, so update first
+        SQL = "UPDATE mapStargates SET stargateName = (SELECT solarSystemName FROM mapSolarSystems "
+        SQL &= "WHERE mapSolarSystems.solarSystemID = mapStargates.destinationSolarSystemID) "
+        SQL &= "WHERE EXISTS (SELECT 1 FROM mapSolarSystems WHERE mapSolarSystems.solarSystemID = mapStargates.solarSystemID)"
+        ExecuteNonQuerySQL(SQL)
+
+        SQL = "UPDATE mapStars SET starName = (SELECT solarSystemName FROM mapSolarSystems "
+        SQL &= "WHERE mapSolarSystems.solarSystemID = mapStars.solarSystemID) "
+        SQL &= "WHERE EXISTS (SELECT 1 FROM mapSolarSystems WHERE mapSolarSystems.solarSystemID = mapStars.solarSystemID)"
+        ExecuteNonQuerySQL(SQL)
+
+        ' The rest of the updates concatenates fields but each are different operators, so select here
+        Dim ConcatOperator As String = "||"
+
+        ' Planets orbit stars, so it's <starName> <celestialIndex>
+        ' First set up the roman look up table
+        Call CreateRomanNumberTable()
+        SQL = "UPDATE mapPlanets SET planetName = (SELECT starName FROM mapStars "
+        SQL &= "WHERE mapStars.starID = mapPlanets.orbitID)" & ConcatOperator & "' '" & ConcatOperator
+        SQL &= "(SELECT roman FROM RomanLookup WHERE RomanLookup.value = mapPlanets.celestialIndex)"
+        ExecuteNonQuerySQL(SQL)
+
+        ' Moons orbit planets
+        SQL = "UPDATE mapMoons SET moonName = (SELECT planetName FROM mapPlanets  "
+        SQL &= "WHERE mapPlanets.planetID = mapMoons.orbitID)" & ConcatOperator
+        SQL &= "' - Moon '" & ConcatOperator & "mapMoons.orbitIndex"
+        ExecuteNonQuerySQL(SQL)
+
+        ' Belts orbit planets
+        SQL = "UPDATE mapAsteroidBelts SET asteroidBeltName = (SELECT planetName FROM mapPlanets  "
+        SQL &= "WHERE mapPlanets.planetID = mapAsteroidBelts.orbitID)" & ConcatOperator
+        SQL &= "' - Asteroid Belt '" & ConcatOperator & "mapAsteroidBelts.orbitIndex"
+        ExecuteNonQuerySQL(SQL)
+
+        ' Stations orbit planets and moons, plus they have the corporation name and operation name if useOperationName is true
+        SQL = "UPDATE npcStations SET stationName = (SELECT planetName FROM mapPlanets "
+        SQL &= "WHERE mapPlanets.planetID = npcStations.orbitID) " & ConcatOperator & "' - '" & ConcatOperator
+        SQL &= "(SELECT corporationName FROM npcCorporations WHERE npcCorporations.corporationID = npcStations.ownerID) "
+        SQL &= "WHERE useOperationName = 0 AND stationName is NULL"
+        ExecuteNonQuerySQL(SQL)
+
+        SQL = "UPDATE npcStations SET stationName = (SELECT planetName FROM mapPlanets "
+        SQL &= "WHERE mapPlanets.planetID = npcStations.orbitID) " & ConcatOperator & "' - '" & ConcatOperator
+        SQL &= "(SELECT corporationName FROM npcCorporations WHERE npcCorporations.corporationID = npcStations.ownerID)" & ConcatOperator & " ' ' " & ConcatOperator
+        SQL &= "(SELECT operationName FROM stationOperations WHERE stationOperations.operationID = npcStations.operationID)"
+        SQL &= "WHERE useOperationName = 1 AND stationName is NULL"
+        ExecuteNonQuerySQL(SQL)
+
+        ' now moons
+        SQL = "UPDATE npcStations SET stationName = (SELECT moonName FROM mapMoons "
+        SQL &= "WHERE mapMoons.moonID = npcStations.orbitID) " & ConcatOperator
+        SQL &= "(SELECT moonName FROM mapMoons WHERE mapMoons.moonID = npcStations.orbitID)" & ConcatOperator & "' - '" & ConcatOperator
+        SQL &= "(SELECT corporationName FROM npcCorporations WHERE npcCorporations.corporationID = npcStations.ownerID) "
+        SQL &= "WHERE useOperationName = 0 AND stationName is NULL"
+        ExecuteNonQuerySQL(SQL)
+
+        SQL = "UPDATE npcStations SET stationName = (SELECT moonName FROM mapMoons "
+        SQL &= "WHERE mapMoons.moonID = npcStations.orbitID) " & ConcatOperator & "' - '" & ConcatOperator
+        SQL &= "(SELECT corporationName FROM npcCorporations WHERE npcCorporations.corporationID = npcStations.ownerID) " & ConcatOperator & " ' ' " & ConcatOperator
+        SQL &= "(SELECT operationName FROM stationOperations WHERE stationOperations.operationID = npcStations.operationID)"
+        SQL &= "WHERE useOperationName = 1 AND stationName is NULL"
+        ExecuteNonQuerySQL(SQL)
+
+        ' and one (at the time of this change) orbited a star
+        SQL = "UPDATE npcStations SET stationName = (SELECT starName FROM mapStars "
+        SQL &= "WHERE mapStars.starID = npcStations.orbitID) " & ConcatOperator & "' - '" & ConcatOperator
+        SQL &= "(SELECT corporationName FROM npcCorporations WHERE npcCorporations.corporationID = npcStations.ownerID) "
+        SQL &= "WHERE useOperationName = 0 AND stationName is NULL"
+        ExecuteNonQuerySQL(SQL)
+
+        SQL = "UPDATE npcStations SET stationName = (SELECT starName FROM mapStars "
+        SQL &= "WHERE mapStars.starID = npcStations.orbitID) " & ConcatOperator & "' - '" & ConcatOperator
+        SQL &= "(SELECT corporationName FROM npcCorporations WHERE npcCorporations.corporationID = npcStations.ownerID)" & ConcatOperator & " ' ' " & ConcatOperator
+        SQL &= "(SELECT operationName FROM stationOperations WHERE stationOperations.operationID = npcStations.operationID)"
+        SQL &= "WHERE useOperationName = 1 AND stationName is NULL"
+        ExecuteNonQuerySQL(SQL)
+
+        ' don't need this anymore
+        Call DropTable("RomanLookup")
+
+    End Sub
+
+    Public Sub CreateRomanNumberTable()
+        Dim DataFields As New List(Of DBField)
+        Dim Table As New List(Of DBTableField) From {
+            New DBTableField("value", FieldType.int_type, 0, False, True),
+            New DBTableField("roman", FieldType.nvarchar_type, 10, True)
+        }
+        Call CreateTable("RomanLookup", Table)
+
+        ' Insert Data for 50 numbers
+        For i = 1 To 50
+            DataFields = New List(Of DBField) From {
+                BuildDatabaseField("value", i, FieldType.int_type),
+                BuildDatabaseField("roman", ToRoman(i), FieldType.nvarchar_type)
+            }
+            Call InsertRecord("RomanLookup", DataFields)
+        Next
+
+    End Sub
+
 End Class

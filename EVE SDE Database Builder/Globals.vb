@@ -384,3 +384,10 @@ Public Class celestialposition2D
     Public Property y As Double
     Public Property z As Double
 End Class
+
+Public Class abgr
+    Public Property a As Integer
+    Public Property b As Integer
+    Public Property g As Integer
+    Public Property r As Integer
+End Class

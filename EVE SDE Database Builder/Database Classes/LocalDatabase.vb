@@ -128,7 +128,4 @@ Public Class LocalDatabase
 
         Return sb.ToString()
     End Function
-
-
-
 End Class

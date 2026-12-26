@@ -16,7 +16,7 @@ Imports System.Reflection
 <Assembly: System.Reflection.AssemblyCompanyAttribute("EVE SDE Database Builder"),  _
  Assembly: System.Reflection.AssemblyConfigurationAttribute("Debug"),  _
  Assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0"),  _
- Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+60634869544656d2aaf360cc0471a4f3298771bc"),  _
+ Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b3befafb7e6328a6edf014807cd12218a33e0c23"),  _
  Assembly: System.Reflection.AssemblyProductAttribute("EVE SDE Database Builder"),  _
  Assembly: System.Reflection.AssemblyTitleAttribute("EVE SDE Database Builder"),  _
  Assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0"),  _

@@ -37,7 +37,6 @@ Public Class skins
         ' Build table
         Dim Table As New List(Of DBTableField) From {
             New DBTableField("skinID", FieldType.int_type, 0, True),
-            New DBTableField("skinDescription", FieldType.text_type, MaxFieldLen, True),
             New DBTableField("internalName", FieldType.varchar_type, 100, True),
             New DBTableField("skinMaterialID", FieldType.int_type, 0, True),
             New DBTableField("isStructureSkin", FieldType.int_type, 0, True),
@@ -88,7 +87,6 @@ Public Class skins
                 With DataField.Value
                     ' Build the insert list
                     DataFields.Add(UpdateDB.BuildDatabaseField("skinID", DataField.Key, FieldType.int_type))
-                    DataFields.Add(UpdateDB.BuildDatabaseField("skinDescription", GetTranslation(.skinDescription, Params.ImportLanguageCode), FieldType.nvarchar_type))
                     DataFields.Add(UpdateDB.BuildDatabaseField("internalName", .internalName, FieldType.varchar_type))
                     DataFields.Add(UpdateDB.BuildDatabaseField("skinMaterialID", .skinMaterialID, FieldType.int_type))
                     DataFields.Add(UpdateDB.BuildDatabaseField("isStructureSkin", BooleanField(.isStructureSkin), FieldType.int_type))
@@ -126,7 +124,6 @@ Public Class skin
     Public Property allowCCPDevs As Boolean
     Public Property internalName As String
     Public Property isStructureSkin As Boolean
-    Public Property skinDescription As TranslatedNameField
     Public Property skinMaterialID As Integer
     Public Property types As List(Of Integer)
     Public Property visibleSerenity As Boolean

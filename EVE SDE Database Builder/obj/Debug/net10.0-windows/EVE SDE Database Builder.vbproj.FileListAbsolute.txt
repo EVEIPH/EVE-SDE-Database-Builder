@@ -43,3 +43,4 @@ C:\Users\brian\OneDrive\EVE Stuff\EVE IPH Projects\EVE-SDE-Database-Builder\Root
 C:\Users\brian\OneDrive\EVE Stuff\EVE IPH Projects\EVE-SDE-Database-Builder\Root Directory\net10.0-windows\EVE SDE Database Builder.runtimeconfig.json
 C:\Users\brian\OneDrive\EVE Stuff\EVE IPH Projects\EVE-SDE-Database-Builder\Root Directory\net10.0-windows\EVE SDE Database Builder.dll
 C:\Users\brian\OneDrive\EVE Stuff\EVE IPH Projects\EVE-SDE-Database-Builder\Root Directory\net10.0-windows\EVE SDE Database Builder.pdb
+C:\Users\brian\OneDrive\EVE Stuff\EVE IPH Projects\EVE-SDE-Database-Builder\Root Directory\net10.0-windows\EVE SDE Database Builder.runtimeconfig.dev.json

@@ -34,6 +34,7 @@ Public Class SQLiteDB
             ' Build a new database if it doesn't exist
             If Not File.Exists(DatabaseFileNameandPath) Then
                 ' Create new DB
+
                 SQLiteConnection.CreateFile(DatabaseFileNameandPath)
             End If
 
@@ -346,7 +347,7 @@ Public Class SQLiteDB
     End Sub
 
     ''' <summary>
-    '''  Sets the names of Stars, Planets, Moons, Asteroid Belts, Stations, and Stargates with this schema
+    '''  Sets the names of Stars, Planets, Moons, Asteroid Belts, Stations, and Stargates with this DB schema
     '''  https://developers.eveonline.com/docs/services/static-data/#automation
     ''' </summary>
     Public Sub SetCelestialNames()
@@ -415,7 +416,7 @@ Public Class SQLiteDB
         SQL &= "WHERE useOperationName = 1 AND stationName is NULL"
         ExecuteNonQuerySQL(SQL)
 
-        ' and one (at the time of this change) orbited a star
+        ' and one station (at the time of this change) orbited a star
         SQL = "UPDATE npcStations SET stationName = (SELECT starName FROM mapStars "
         SQL &= "WHERE mapStars.starID = npcStations.orbitID) " & ConcatOperator & "' - '" & ConcatOperator
         SQL &= "(SELECT corporationName FROM npcCorporations WHERE npcCorporations.corporationID = npcStations.ownerID) "
